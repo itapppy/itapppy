@@ -1,4 +1,9 @@
-## Hi there 👋
+😘 我是happy,一个代码小白
+# Contact Me
+1. 📱 +86 16622162770
+2. 📧 1666061840@qq.com
+3. [bili@心字欲成灰](https://space.bilibili.com/511157547 "帅哥") 
+
 
 <!--
 **itapppy/itapppy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
